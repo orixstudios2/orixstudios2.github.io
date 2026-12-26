@@ -1,20 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1>Privacy Policy</h1><p class="muted">Last updated: <span id="date"></span></p>
-<p>This privacy policy applies to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we"). Our apps are free games.</p>
-<h2>Information we collect</h2>
-<p>We do not ask for your name, email, phone number or any account. Your game progress (levels, coins, settings) is saved only on your device.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>Our apps show ads from Google AdMob. Google may collect and use information such as your device's advertising ID, IP address, approximate location, device information and how you interact with ads, to show ads, measure them and prevent fraud. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can reset or delete your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads / Privacy &gt; Ads). Users in the EEA, UK and Switzerland are asked for consent before personalised ads are shown.</p>
-<h2>Third-party services</h2><ul><li><a href="https://policies.google.com/privacy">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li></ul>
-<h2>Children</h2><p>Our apps are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
-<h2>Data deletion</h2><p>All game data is stored on your device. Uninstalling the app deletes it. For any question, email us and we will reply.</p>
-<h2>Changes</h2><p>We may update this policy. Changes are posted on this page.</p>
-<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
-<p><a href="index.html">Back</a></p></div>
-<script>
-document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
-fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
-document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
-document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - Color Match Mania</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.65;color:#1b1b2f;background:#fff}
+  h1{font-size:28px} h2{margin-top:28px;font-size:20px} code{background:#f0f0f7;padding:1px 5px;border-radius:4px}
+  a{color:#3b3bd6}
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p><strong>App:</strong> Color Match Mania (<code>com.nebulaai.colormatchmania</code>)<br>
+<strong>Developer:</strong> [YOUR NAME OR STUDIO NAME]<br>
+<strong>Contact:</strong> [YOUR SUPPORT EMAIL]<br>
+<strong>Last updated:</strong> December 27, 2026</p>
+
+<p>Color Match Mania ("the app") is a free color sorting puzzle game. This policy explains what information the app uses and how it is handled.</p>
+
+<h2>1. Information we do not collect</h2>
+<p>The app does not require an account. We do not ask for your name, email, phone number, contacts, photos, files, microphone, camera or precise location, and we do not run our own servers that store personal data.</p>
+
+<h2>2. Game progress stored on your device</h2>
+<p>Your levels, stars, coins, missions, settings and achievements are saved only on your device. If you uninstall the app or clear its data, this information is removed. The optional Backup feature creates a code on your device that you copy yourself; we do not receive it.</p>
+
+<h2>3. Advertising (Google AdMob)</h2>
+<p>The app shows ads using Google AdMob (banner, interstitial and rewarded video ads). AdMob and its partners may collect and use information such as your device's advertising ID, IP address (approximate location), device and app information, crash and diagnostic data, and your interactions with ads, to show ads, measure performance, prevent fraud and improve services.</p>
+<p>Where required (for example in the European Economic Area and the UK) the app shows Google's consent form so you can choose your ad preferences. You can reset or delete your advertising ID or opt out of ad personalization in your Android settings (Settings &gt; Privacy &gt; Ads).</p>
+<p>Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>4. Remote settings</h2>
+<p>The app may download a small settings file (for example, whether ads are enabled and how often they appear) from this website. This request can reveal your IP address to the web host (GitHub Pages), as with any internet request. No personal data is sent by the app.</p>
+
+<h2>5. Children</h2>
+<p>The app is not directed to children under 13 and we do not knowingly collect personal information from children. If you believe a child has provided information, contact us and we will help.</p>
+
+<h2>6. Data security and retention</h2>
+<p>Data exchanged with ad services is sent over secure connections. We keep no personal data ourselves. Data held by Google AdMob is governed by Google's privacy policy.</p>
+
+<h2>7. Your choices</h2>
+<ul>
+  <li>Uninstall the app to remove all game data from your device.</li>
+  <li>Reset your advertising ID or turn off personalized ads in Android settings.</li>
+  <li>Use the in-app consent options if shown in your region.</li>
+</ul>
+
+<h2>8. Changes to this policy</h2>
+<p>We may update this policy. The latest version will always be available at this page, with the "last updated" date changed.</p>
+
+<h2>9. Contact</h2>
+<p>Questions? Email <strong>[YOUR SUPPORT EMAIL]</strong>.</p>
+</body>
+</html>
