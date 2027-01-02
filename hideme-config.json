@@ -1,0 +1,7 @@
+{
+  "adsEnabled": true,
+  "bannerEnabled": true,
+  "interstitialEnabled": true,
+  "rewardedEnabled": true,
+  "interstitialMinGapSec": 240
+}
