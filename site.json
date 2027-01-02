@@ -2,7 +2,7 @@
   "developerName": "orix studio",
   "email": "skjunaid21@gmail.com",
   "apps": [
-    { "name": "Color match Mania", "playUrl": "" },
-    { "name": "Hide Me", "playUrl": "" }
+    { "name": "Color match Mania", "playUrl": "", "privacyUrl": "privacy.html" },
+    { "name": "Hide Me", "playUrl": "", "privacyUrl": "hideme-privacy.html" }
   ]
 }
